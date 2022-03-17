@@ -11,7 +11,7 @@ Download the app from the Microsoft Store or download the zip archive, extract i
 and try step 2.
 
 ## Arch Based Distros
-1. Download the deb file from the releases page.
+1. Download the rpm file from the releases page.
 2. Install it with terminal: `sudo rpm -i rpmfile.rpm`
 
 # Mac OS
