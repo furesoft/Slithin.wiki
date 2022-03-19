@@ -12,7 +12,8 @@ and try step 2.
 
 ## Arch Based Distros
 1. Download the rpm file from the releases page.
-2. Install it with terminal: `sudo rpm -i rpmfile.rpm`
+2. Manually remove icu*, libicu* and libssl* dependencies generated from debtap, as those are not presented in the same name as in arch package repository
+3. Install it with terminal: `sudo rpm -i rpmfile.rpm`
 
 # Mac OS
 1. Download and install the .Net Runtime for your architecure ([https://dotnet.microsoft.com/en-us/download/dotnet/6.0](https://dotnet.microsoft.com/en-us/download/dotnet/6.0))
