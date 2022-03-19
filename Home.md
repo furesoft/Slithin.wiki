@@ -21,6 +21,6 @@ I am German guy born in 1997. I was always interested in using new technologies.
 
 I always was the guy who has helped others with problems in using computers or coding problems. So then I decided to help by making a keynote about personal security using devices and online services. 
 
-In september I will start an apprenticeship as Software Developer. I hope you enjoy my work and contribute to make Slithin much better to use and fits more of your purposes.
+In september I will start an apprenticeship as Software Developer. I hope you enjoy my work and contribute to make Slithin much better to use.
 
  
