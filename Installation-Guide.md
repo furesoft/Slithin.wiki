@@ -19,4 +19,5 @@ and try step 2.
 1. Download and install the .Net Runtime for your architecure ([https://dotnet.microsoft.com/en-us/download/dotnet/6.0](https://dotnet.microsoft.com/en-us/download/dotnet/6.0))
 2. Download the MacOS Version of Slithin and extract the archive
 3. Open the terminal and navigate to the extracted diectory with: cd 
-4. type: dotnet Slithin.dll
+4. type: sudo spctl --global-disable
+5. type: dotnet Slithin.dll
