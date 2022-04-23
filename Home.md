@@ -10,6 +10,8 @@ A lot of good things are planned to be implemented.
 - A marketplace to share your assets (Screen Images, Notebooks, Templates, etc.)
 - Translated user interface to make it more comfortable for you to use Slithin
 - Dark Mode
+- Cloud Connection
+- Change AutoSleepTime
 
 # Contribution
 
