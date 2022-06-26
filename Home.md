@@ -11,7 +11,6 @@ A lot of good things are planned to be implemented.
 - Translated user interface to make it more comfortable for you to use Slithin
 - Dark Mode
 - Cloud Connection
-- Change AutoSleepTime
 
 # Contribution
 
