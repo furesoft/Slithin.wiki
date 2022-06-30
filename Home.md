@@ -2,7 +2,7 @@
 
 The name "Slithin" is an homage to the race slitheen from the BBC series Dr. Who. 
 
-I started to develop this tool because there are not much tools to solve the usage problems that the remarkable tablet has. The program is free forever because I believe good software can exist without any costs for the users. But feel free to donate cryptocurrencies to support my work and make it possible to continue the development of Slithin. 
+I started to develop this tool because there are not much tools to solve the usage problems that the remarkable tablet has. The program is free forever because I believe good software can exist without any costs for the users. But feel free to donate cryptocurrencies or on patreon to support my work and make it possible to continue the development of Slithin. 
 
 A lot of good things are planned to be implemented. 
 
