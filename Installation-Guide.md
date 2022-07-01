@@ -4,9 +4,14 @@ Download the app from the Microsoft Store or download the zip archive, extract i
 # Linux
 
 ## Debian Based Distros
-1. Download the deb file from the releases page.
-2. Install it with terminal: `sudo dpkg -i debfile.deb`
-3. If dependencies are missing:
+1. Install Libgdi+
+`sudo add-apt-repository ppa:quamotion/ppa
+sudo apt-get update
+sudo apt-get install -y libgdiplus`
+
+2. Download the deb file from the releases page.
+3. Install it with terminal: `sudo dpkg -i debfile.deb`
+4. If dependencies are missing:
 `sudo apt install --fix-broken`
 and try step 2.
 
