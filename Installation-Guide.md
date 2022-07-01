@@ -5,9 +5,12 @@ Download the app from the Microsoft Store or download the zip archive, extract i
 
 ## Debian Based Distros
 1. Install Libgdi+
-`sudo add-apt-repository ppa:quamotion/ppa
-sudo apt-get update
-sudo apt-get install -y libgdiplus`
+
+`sudo add-apt-repository ppa:quamotion/ppa`
+
+`sudo apt-get update`
+
+`sudo apt-get install -y libgdiplus`
 
 2. Download the deb file from the releases page.
 3. Install it with terminal: `sudo dpkg -i debfile.deb`
