@@ -18,7 +18,7 @@ You can always make issues about problems or feature request. Translating Slithi
 
 # About the guy making Slithin
 
-I am a German guy born in 1997. I was always interested in using new technologies. I fell in love in coding when I was 11. I have learned coding by watching youtube videos and reading programming books. Exploring source code from open-source applications has helped me a lot. I decided to make all my projects also open-source to help other people to learn coding. I have published a lot of libraries on nuget mostly for my own usage or of learning purposes. 
+I am a German guy born in 1997. I was always interested in using new technologies. I fell in love with coding when I was 11. I have learned coding by watching youtube videos and reading programming books. Exploring source code from open-source applications has helped me a lot. I decided to make all my projects also open-source to help other people to learn coding. I have published a lot of libraries on nuget mostly for my own usage or of learning purposes. 
 
 I always was the guy who has helped others with problems in using computers or coding problems. So then I decided to help by making a keynote about personal security using devices and online services. 
 
